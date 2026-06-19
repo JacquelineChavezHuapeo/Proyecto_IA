@@ -34,6 +34,7 @@ conda activate streamlit
 ```bash
 pip install -r requirements.txt
 ```
+Nota: la imagen "aseguradora" debe de estar en la misma carpeta que la app
 7.  Ejecutamos la aplicación
 ```bash
 streamlit run app.py
